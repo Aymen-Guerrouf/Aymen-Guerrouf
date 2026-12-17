@@ -1,4 +1,4 @@
-```markdown
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Aymen+Guerrouf;Backend+Developer+%7C+AI+Enthusiast" alt="Typing SVG" />
 </p>
@@ -64,4 +64,3 @@ I'm a Computer Science Engineering student interested in backend engineering, sy
 <p align="center">
   <i>Always learning. Always building.</i>
 </p>
-```
