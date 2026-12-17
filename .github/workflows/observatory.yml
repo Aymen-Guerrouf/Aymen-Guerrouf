@@ -1,0 +1,50 @@
+name: Refresh Observatory
+
+on:
+  schedule:
+    # Every six hours, offset from the top of the hour.
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/observatory.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: observatory-refresh
+  cancel-in-progress: false
+
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Measure and redraw the observatory
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: Aymen-Guerrouf
+        run: python scripts/generate_observatory.py
+
+      - name: Commit refreshed telemetry
+        run: |
+          if git diff --quiet -- data/observatory.json assets/observatory-desktop.svg assets/observatory-mobile.svg; then
+            echo "Observatory already current — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/observatory.json assets/observatory-desktop.svg assets/observatory-mobile.svg
+          git commit -m "chore: refresh observatory telemetry [skip ci]"
+          git push
