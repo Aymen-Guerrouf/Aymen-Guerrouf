@@ -1,10 +1,10 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 760px)" srcset="./assets/observatory-mobile.svg" />
-    <img src="./assets/observatory-desktop.svg" width="100%" alt="The Developer Observatory — live GitHub telemetry for Aymen-Guerrouf: radial contribution calendar with streaks and peak day, language DNA helix, and an activity ledger." />
+    <source media="(max-width: 760px)" srcset="./assets/dot-atlas-mobile.svg" />
+    <img src="./assets/dot-atlas-desktop.svg" width="100%" alt="Dot Atlas — Aymen Guerrouf: sparse contribution dot field (369 days, 53 weeks), proportional language specimen by repository count, public GitHub ledger." />
   </picture>
 </div>
 
 <p align="center">
-  <sub><strong>THE DEVELOPER OBSERVATORY</strong> · live GitHub telemetry for @Aymen-Guerrouf · refreshed every 6 h by GitHub Actions · <a href="./data/observatory.json">snapshot</a> · <a href="./scripts/generate_observatory.py">generator</a></sub>
+  <sub><strong>DOT ATLAS</strong> · live GitHub telemetry for @Aymen-Guerrouf · refreshed every 6 h by GitHub Actions · <a href="./data/dot-atlas.json">snapshot</a> · <a href="./scripts/generate_dot_atlas.py">generator</a></sub>
 </p>
