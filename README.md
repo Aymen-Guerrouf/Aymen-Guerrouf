@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(max-width: 760px)" srcset="./assets/observatory-mobile.svg" />
-    <img src="./assets/observatory-desktop.svg" width="100%" alt="The Developer Observatory — live GitHub telemetry for Aymen-Guerrouf: radial contribution sky with streaks and peak day, language DNA helix, and an activity ledger with 476 all-time contributions, 382 public commits, 26 repositories and 21 pull requests." />
+    <img src="./assets/observatory-desktop.svg" width="100%" alt="The Developer Observatory — live GitHub telemetry for Aymen-Guerrouf: radial contribution calendar with streaks and peak day, language DNA helix, and an activity ledger." />
   </picture>
 </div>
 

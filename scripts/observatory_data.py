@@ -247,9 +247,11 @@ def collect_live(username: str) -> dict:
     primary = Counter(r["language"] for r in source_repos if r.get("language"))
     primary_languages = [{"name": name, "repos": count} for name, count in primary.most_common()]
 
-    commits = _search_total(f"author:{username}", headers, kind="commits")
-    pull_requests = _search_total(f"author:{username} type:pr", headers)
-    issues = _search_total(f"author:{username} type:issue", headers)
+    # Explicitly public: a PAT can otherwise surface private-repo activity,
+    # while the workflow's GITHUB_TOKEN only sees public data.
+    commits = _search_total(f"author:{username} is:public", headers, kind="commits")
+    pull_requests = _search_total(f"author:{username} is:public type:pr", headers)
+    issues = _search_total(f"author:{username} is:public type:issue", headers)
     contributions = fetch_contributions(username)
 
     data = {

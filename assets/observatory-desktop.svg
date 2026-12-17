@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="obs-title obs-desc">
 <title id="obs-title">The Developer Observatory — Aymen-Guerrouf</title>
-<desc id="obs-desc">Live GitHub telemetry for Aymen-Guerrouf: 173 contributions in the last year, 476 all-time, 26 public repositories, 382 public commits, 21 pull requests. Languages by byte share: Jupyter Notebook 60.6%, HTML 33.0%.</desc>
+<desc id="obs-desc">Live GitHub telemetry for Aymen-Guerrouf: 173 contributions in the last year, 476 all-time, 26 public repositories, 270 public commits, 15 pull requests. Languages by byte share: Jupyter Notebook 60.5%, HTML 33.0%.</desc>
 <defs><pattern id="dotgrid-desktop" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.82" fill="#1B2629"/></pattern></defs>
 <rect width="1200" height="1040" fill="#0A0D0F"/>
 <rect width="1200" height="1040" fill="url(#dotgrid-desktop)" opacity="0.62"/>
@@ -21,7 +21,7 @@
 <text x="104" y="56" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#C8F36B" font-weight="700" letter-spacing="1.8">FIELD STATION / LIVE GITHUB TELEMETRY</text>
 <text x="102" y="108" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="45" font-weight="700" fill="#EAE6DA" letter-spacing="0.1">DEVELOPER <tspan font-style="italic" font-weight="400" fill="#C8F36B">OBSERVATORY</tspan></text>
 <text x="1154" y="54" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12.2" fill="#EAE6DA" text-anchor="end" letter-spacing="1.3">OBSERVER / @Aymen-Guerrouf</text>
-<text x="1154" y="77" text-anchor="end" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#8D9993" letter-spacing="0.7"><tspan fill="#C8F36B">●</tspan> LIVE FEED · SYNCED 2026-12-17 · 22:57 UTC</text>
+<text x="1154" y="77" text-anchor="end" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#8D9993" letter-spacing="0.7"><tspan fill="#C8F36B">●</tspan> LIVE FEED · SYNCED 2026-12-17 · 23:07 UTC</text>
 <text x="1154" y="98" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.2" fill="#5F6D69" text-anchor="end" letter-spacing="1.2">WINDOW 14 DEC 2025 → 17 DEC 2026</text>
 </g>
 <line x1="46" y1="132" x2="1154" y2="132" stroke="#263337" stroke-width="1"/>
@@ -54,8 +54,8 @@
 <line x1="467" y1="746" x2="477" y2="746" stroke="#334447" stroke-width="1"/>
 <g id="language-dna">
 <text x="46" y="160" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12.4" fill="#EAE6DA" letter-spacing="1.7"><tspan fill="#C8F36B" font-weight="700">01</tspan> / LANGUAGE DNA</text>
-<text x="46" y="178" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10" fill="#5F6D69" letter-spacing="1.2">BYTE-WEIGHTED GENOME · 23 NON-FORK REPOS</text>
-<text x="46" y="393" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.8" fill="#5F6D69" text-anchor="middle" letter-spacing="1.3" transform="rotate(-90 58 393)">GENOME LENGTH · 47.1 MB</text>
+<text x="46" y="178" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10" fill="#5F6D69" letter-spacing="1.2">BYTE-WEIGHTED GENOME · 24 NON-FORK REPOS</text>
+<text x="46" y="393" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.8" fill="#5F6D69" text-anchor="middle" letter-spacing="1.3" transform="rotate(-90 58 393)">GENOME LENGTH · 47.2 MB</text>
 <line x1="112" y1="221" x2="112" y2="563" stroke="#263337" stroke-width="1" stroke-dasharray="1 6"/>
 <line x1="89.96" y1="231.15" x2="134.04" y2="231.15" stroke="#E0A458" stroke-width="1.19" opacity="0.59"/>
 <line x1="83.94" y1="238.3" x2="140.06" y2="238.3" stroke="#E0A458" stroke-width="1.19" opacity="0.45"/>
@@ -281,7 +281,7 @@
 <text x="112" y="578" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" fill="#5F6D69" text-anchor="middle">3′</text>
 <rect x="184" y="225" width="4" height="32" fill="#E0A458" rx="2"/>
 <text x="196" y="238" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="15.2" fill="#EAE6DA" font-weight="500">Jupyter Notebook</text>
-<text x="458" y="238" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="22" fill="#E0A458" font-weight="700" text-anchor="end" letter-spacing="-0.4">60.6%</text>
+<text x="458" y="238" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="22" fill="#E0A458" font-weight="700" text-anchor="end" letter-spacing="-0.4">60.5%</text>
 <text x="196" y="254.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.8" fill="#8D9993" letter-spacing="0.4">28.6 MB · 3 repos</text>
 <rect x="184" y="273.5" width="4" height="32" fill="#B7654A" rx="2"/>
 <text x="196" y="286.5" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="15.2" fill="#EAE6DA" font-weight="500">HTML</text>
@@ -289,8 +289,8 @@
 <text x="196" y="303" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.8" fill="#8D9993" letter-spacing="0.4">15.6 MB · 8 repos</text>
 <rect x="184" y="322" width="4" height="32" fill="#C8F36B" rx="2"/>
 <text x="196" y="335" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="15.2" fill="#EAE6DA" font-weight="500">Python</text>
-<text x="458" y="335" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="22" fill="#C8F36B" font-weight="700" text-anchor="end" letter-spacing="-0.4">2.3%</text>
-<text x="196" y="351.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.8" fill="#8D9993" letter-spacing="0.4">1.08 MB · 7 repos</text>
+<text x="458" y="335" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="22" fill="#C8F36B" font-weight="700" text-anchor="end" letter-spacing="-0.4">2.4%</text>
+<text x="196" y="351.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.8" fill="#8D9993" letter-spacing="0.4">1.14 MB · 8 repos</text>
 <rect x="184" y="370.5" width="4" height="32" fill="#7FD4C1" rx="2"/>
 <text x="196" y="383.5" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="15.2" fill="#EAE6DA" font-weight="500">JavaScript</text>
 <text x="458" y="383.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="22" fill="#7FD4C1" font-weight="700" text-anchor="end" letter-spacing="-0.4">2.1%</text>
@@ -306,7 +306,7 @@
 <text x="196" y="523" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.8" fill="#5F6D69" letter-spacing="0.55">OTHER 0.06% / CSS, DOCKERFILE +5</text>
 <line x1="46" y1="582" x2="458" y2="582" stroke="#263337" stroke-width="1"/>
 <text x="46" y="603" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.0" fill="#8D9993" letter-spacing="1.05"><tspan fill="#C8F36B" font-weight="700">WORKING GENOME</tspan> / PRIMARY LANGUAGE BY REPO</text>
-<text x="458" y="603" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" fill="#5F6D69" text-anchor="end" letter-spacing="1.1">22 REPOS</text>
+<text x="458" y="603" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" fill="#5F6D69" text-anchor="end" letter-spacing="1.1">23 REPOS</text>
 <rect x="46" y="616" width="9" height="14" fill="#7FD4C1" rx="2.2"/>
 <rect x="57.4" y="616" width="9" height="14" fill="#7FD4C1" rx="2.2"/>
 <rect x="68.8" y="616" width="9" height="14" fill="#7FD4C1" rx="2.2"/>
@@ -319,23 +319,24 @@
 <rect x="148.6" y="616" width="9" height="14" fill="#7FD4C1" rx="2.2"/>
 <rect x="160" y="616" width="9" height="14" fill="#7FD4C1" rx="2.2"/>
 <text x="107.5" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">JS 11</text>
-<rect x="193.4" y="616" width="9" height="14" fill="#E0A458" rx="2.2"/>
-<rect x="204.8" y="616" width="9" height="14" fill="#E0A458" rx="2.2"/>
-<rect x="216.2" y="616" width="9" height="14" fill="#E0A458" rx="2.2"/>
-<text x="209.3" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">JUP 3</text>
-<rect x="249.6" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
-<rect x="261" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
-<rect x="272.4" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
-<text x="265.5" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">PY 3</text>
-<rect x="305.8" y="616" width="9" height="14" fill="#9BA79B" rx="2.2"/>
+<rect x="193.4" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
+<rect x="204.8" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
+<rect x="216.2" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
+<rect x="227.6" y="616" width="9" height="14" fill="#C8F36B" rx="2.2"/>
+<text x="215" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">PY 4</text>
+<rect x="261" y="616" width="9" height="14" fill="#E0A458" rx="2.2"/>
+<rect x="272.4" y="616" width="9" height="14" fill="#E0A458" rx="2.2"/>
+<rect x="283.8" y="616" width="9" height="14" fill="#E0A458" rx="2.2"/>
+<text x="276.9" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">JUP 3</text>
 <rect x="317.2" y="616" width="9" height="14" fill="#9BA79B" rx="2.2"/>
-<text x="316" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">SH 2</text>
-<rect x="350.6" y="616" width="9" height="14" fill="#B7654A" rx="2.2"/>
+<rect x="328.6" y="616" width="9" height="14" fill="#9BA79B" rx="2.2"/>
+<text x="327.4" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">SH 2</text>
 <rect x="362" y="616" width="9" height="14" fill="#B7654A" rx="2.2"/>
-<text x="360.8" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">HTML 2</text>
-<rect x="395.4" y="616" width="9" height="14" fill="#7B98C0" rx="2.2"/>
-<text x="399.9" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">TS 1</text>
-<text x="46" y="674" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#EAE6DA" letter-spacing="0.1">JavaScript is the primary language in 11 of 22 repos.</text>
+<rect x="373.4" y="616" width="9" height="14" fill="#B7654A" rx="2.2"/>
+<text x="372.2" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">HTML 2</text>
+<rect x="406.8" y="616" width="9" height="14" fill="#7B98C0" rx="2.2"/>
+<text x="411.3" y="646.5" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.5" fill="#5F6D69" text-anchor="middle" letter-spacing="0.1">TS 1</text>
+<text x="46" y="674" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#EAE6DA" letter-spacing="0.1">JavaScript is the primary language in 11 of 23 repos.</text>
 </g>
 <g id="contribution-sky">
 <text x="492" y="160" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12.4" fill="#EAE6DA" letter-spacing="1.7"><tspan fill="#C8F36B" font-weight="700">02</tspan> / CONTRIBUTION SKY</text>
@@ -837,13 +838,13 @@
 <text x="46" y="894" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#EAE6DA" letter-spacing="1.3">CONTRIBUTIONS</text>
 <text x="46" y="911" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" fill="#8D9993" letter-spacing="0.08">ALL TIME · 2023—2026</text>
 <text x="46" y="927" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.9" fill="#5F6D69" letter-spacing="0.08">’23 4 · ’24 51 · ’25 250 · ’26 171</text>
-<text x="244" y="870" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="52" fill="#EAE6DA" font-weight="700" letter-spacing="-1.2">382</text>
+<text x="244" y="870" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="52" fill="#EAE6DA" font-weight="700" letter-spacing="-1.2">270</text>
 <text x="244" y="894" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#EAE6DA" letter-spacing="1.3">PUBLIC COMMITS</text>
 <text x="244" y="911" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" fill="#8D9993" letter-spacing="0.08">AUTHORED · SEARCH INDEX</text>
 <text x="442" y="870" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="52" fill="#EAE6DA" font-weight="700" letter-spacing="-1.2">26</text>
 <text x="442" y="894" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#EAE6DA" letter-spacing="1.3">PUBLIC REPOSITORIES</text>
 <text x="442" y="911" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" fill="#8D9993" letter-spacing="0.08">24 SOURCE · 2 FORKS · 14 STARS</text>
-<text x="634" y="870" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="52" fill="#EAE6DA" font-weight="700" letter-spacing="-1.2">21</text>
+<text x="634" y="870" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="52" fill="#EAE6DA" font-weight="700" letter-spacing="-1.2">15</text>
 <text x="634" y="894" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#EAE6DA" letter-spacing="1.3">PULL REQUESTS</text>
 <text x="634" y="911" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" fill="#8D9993" letter-spacing="0.08">OPENED · 9 FOLLOWERS</text>
 <line x1="222" y1="812" x2="222" y2="930" stroke="#192327" stroke-width="1"/>
@@ -852,8 +853,8 @@
 <line x1="792" y1="812" x2="792" y2="930" stroke="#192327" stroke-width="1"/>
 <text x="816" y="824" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10" fill="#C8F36B" font-weight="700" letter-spacing="1.5">FIELD SUMMARY / LAST YEAR</text>
 <text x="816" y="848" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.8" fill="#5F6D69" letter-spacing="1">GENOME</text>
-<text x="880" y="848" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#EAE6DA">JavaScript leads 11/22 primary repos;</text>
-<text x="880" y="866" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#EAE6DA">Jupyter Notebook holds 60.6% of bytes.</text>
+<text x="880" y="848" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#EAE6DA">JavaScript leads 11/23 primary repos;</text>
+<text x="880" y="866" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#EAE6DA">Jupyter Notebook holds 60.5% of bytes.</text>
 <text x="816" y="890" font-family="'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.8" fill="#5F6D69" letter-spacing="1">RHYTHM</text>
 <text x="880" y="890" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#EAE6DA">March 2026 peaks at 64 contributions;</text>
 <text x="880" y="908" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#EAE6DA">38 active days across the year.</text>
