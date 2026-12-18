@@ -25,7 +25,7 @@ I'm a Computer Science Engineering student interested in backend engineering, sy
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java&theme=dark" />
 </p>
 
 **Backend Development**
@@ -37,7 +37,7 @@ I'm a Computer Science Engineering student interested in backend engineering, sy
 **Databases & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,git,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,cassandra,neo4j,git,linux,powerbi&theme=dark" />
 </p>
 
 **Machine Learning**
