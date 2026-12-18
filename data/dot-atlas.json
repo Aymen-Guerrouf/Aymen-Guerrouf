@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "username": "Aymen-Guerrouf",
-  "generated_at": "2026-12-17T23:40:17+00:00",
+  "generated_at": "2026-12-18T05:19:02+00:00",
   "profile": {
     "login": "Aymen-Guerrouf",
     "name": "gu3rr0u6",
@@ -20,87 +20,87 @@
     "stars": 14,
     "forks_count": 1
   },
-  "commits_public": 271,
+  "commits_public": 275,
   "pull_requests": 15,
   "issues": 0,
-  "total_language_bytes": 47204380,
+  "total_language_bytes": 47254223,
   "languages": [
     {
       "name": "Jupyter Notebook",
       "bytes": 28569498,
-      "share": 60.522981130140884,
+      "share": 60.45914245590283,
       "repos": 3
     },
     {
       "name": "HTML",
       "bytes": 15559650,
-      "share": 32.96230137966011,
+      "share": 32.92753327041268,
       "repos": 8
     },
     {
       "name": "Python",
-      "bytes": 1141424,
-      "share": 2.4180467998944164,
+      "bytes": 1191267,
+      "share": 2.5209746862201077,
       "repos": 8
     },
     {
       "name": "JavaScript",
       "bytes": 989160,
-      "share": 2.0954835123350843,
+      "share": 2.0932732297809657,
       "repos": 15
     },
     {
       "name": "TypeScript",
       "bytes": 742767,
-      "share": 1.5735128816436101,
+      "share": 1.57185316537741,
       "repos": 4
     },
     {
       "name": "Shell",
       "bytes": 175349,
-      "share": 0.3714676477055731,
+      "share": 0.37107582956130714,
       "repos": 3
     },
     {
       "name": "CSS",
       "bytes": 8420,
-      "share": 0.01783732780729246,
+      "share": 0.017818513278696806,
       "repos": 3
     },
     {
       "name": "Dockerfile",
       "bytes": 6040,
-      "share": 0.01279542279763022,
+      "share": 0.012781926389944027,
       "repos": 5
     },
     {
       "name": "PowerShell",
       "bytes": 5798,
-      "share": 0.012282758506731791,
+      "share": 0.01226980284915488,
       "repos": 1
     },
     {
       "name": "Smarty",
       "bytes": 3106,
-      "share": 0.006579897882357528,
+      "share": 0.0065729575111202225,
       "repos": 1
     },
     {
       "name": "C++",
       "bytes": 2599,
-      "share": 0.005505845008450487,
+      "share": 0.005500037531037173,
       "repos": 1
     },
     {
       "name": "PLpgSQL",
       "bytes": 479,
-      "share": 0.0010147363443816018,
+      "share": 0.0010136660166859585,
       "repos": 1
     },
     {
       "name": "Procfile",
       "bytes": 90,
-      "share": 0.0001906602734746225,
+      "share": 0.00019045916806207988,
       "repos": 1
     }
   ],
@@ -132,10 +132,10 @@
   ],
   "contributions": {
     "window_start": "2025-12-14",
-    "window_end": "2026-12-17",
-    "days": 369,
-    "last_year_total": 173,
-    "active_days": 38,
+    "window_end": "2026-12-18",
+    "days": 370,
+    "last_year_total": 179,
+    "active_days": 39,
     "peak_count": 25,
     "peak_dates": [
       "2026-03-12"
@@ -146,15 +146,15 @@
       "end": "2026-10-17"
     },
     "current_streak": {
-      "days": 1,
-      "end": "2026-12-17"
+      "days": 2,
+      "end": "2026-12-18"
     },
     "peak_month": {
       "key": "2026-03",
       "name": "March 2026",
       "count": 64
     },
-    "all_time_total": 476,
+    "all_time_total": 482,
     "year_totals": [
       {
         "year": "2023",
@@ -170,7 +170,7 @@
       },
       {
         "year": "2026",
-        "count": 171
+        "count": 177
       }
     ],
     "calendar": [
@@ -1648,6 +1648,10 @@
       ],
       [
         "2026-12-17",
+        6
+      ],
+      [
+        "2026-12-18",
         6
       ]
     ]
