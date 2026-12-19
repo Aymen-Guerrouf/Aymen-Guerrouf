@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "username": "Aymen-Guerrouf",
-  "generated_at": "2026-12-19T12:00:22+00:00",
+  "generated_at": "2026-12-19T17:01:53+00:00",
   "profile": {
     "login": "Aymen-Guerrouf",
     "name": "gu3rr0u6",
@@ -134,11 +134,11 @@
     "window_start": "2025-12-14",
     "window_end": "2026-12-19",
     "days": 371,
-    "last_year_total": 180,
-    "active_days": 39,
-    "peak_count": 25,
+    "last_year_total": 210,
+    "active_days": 40,
+    "peak_count": 30,
     "peak_dates": [
-      "2026-03-12"
+      "2026-12-19"
     ],
     "longest_streak": {
       "days": 4,
@@ -146,15 +146,15 @@
       "end": "2026-10-17"
     },
     "current_streak": {
-      "days": 0,
-      "end": null
+      "days": 3,
+      "end": "2026-12-19"
     },
     "peak_month": {
       "key": "2026-03",
       "name": "March 2026",
       "count": 64
     },
-    "all_time_total": 483,
+    "all_time_total": 513,
     "year_totals": [
       {
         "year": "2023",
@@ -170,7 +170,7 @@
       },
       {
         "year": "2026",
-        "count": 178
+        "count": 208
       }
     ],
     "calendar": [
@@ -1656,7 +1656,7 @@
       ],
       [
         "2026-12-19",
-        0
+        30
       ]
     ]
   }
