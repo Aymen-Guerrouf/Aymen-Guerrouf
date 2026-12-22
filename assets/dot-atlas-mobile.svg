@@ -464,7 +464,7 @@
 <text x="282" y="1081.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.2" fill="#171229" font-weight="700" letter-spacing="1">STARS</text>
 <text x="368" y="1063.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="36" fill="#171229" letter-spacing="-1.4">10</text>
 <text x="368" y="1081.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.2" fill="#171229" font-weight="700" letter-spacing="1">FOLLOWERS</text>
-<text x="456" y="1093.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7" fill="#766CA3" text-anchor="end" letter-spacing="0.6">24 SOURCE · 2 FORKS · 0 ISSUES · FOLLOWING 14</text>
+<text x="456" y="1093.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7" fill="#766CA3" text-anchor="end" letter-spacing="0.6">24 SOURCE · 2 FORKS · 0 ISSUES · FOLLOWING 15</text>
 <line x1="24" y1="1105.9" x2="456" y2="1105.9" stroke="#AFA5D6" stroke-width="1"/>
 <text x="24" y="1121.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.2" fill="#766CA3" letter-spacing="0.7">DOT ATLAS — DATA / GITHUB REST + PUBLIC CONTRIBUTIONS API</text>
 <text x="456" y="1121.9" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.2" fill="#766CA3" text-anchor="end" letter-spacing="0.7">AUTO-GENERATED / REFRESHED EVERY 6 H</text>
