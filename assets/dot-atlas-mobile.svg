@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="1134" viewBox="0 0 480 1134" role="img" aria-labelledby="dot-atlas-title dot-atlas-desc">
 <title id="dot-atlas-title">Dot Atlas — Aymen-Guerrouf (mobile)</title>
-<desc id="dot-atlas-desc">Dot Atlas for Aymen-Guerrouf: 261 contributions in the last year across 41 active days, 566 all-time, peak day 79 on 19 DEC, longest streak 5 days (17—21 DEC), peak month DECEMBER with 109. Dot field covers 54 weeks × 7 days (368 days); active days are scaled circles. Primary languages by repository (23 repos, 6 languages): JavaScript 11, Python 4, Jupyter Notebook 3, Shell 2, HTML 2, TypeScript 1. Public ledger: 26 public repos, 276 public commits, 15 pull requests, 15 stars, 10 followers.</desc>
+<desc id="dot-atlas-desc">Dot Atlas for Aymen-Guerrouf: 261 contributions in the last year across 41 active days, 566 all-time, peak day 79 on 19 DEC, longest streak 5 days (17—21 DEC), peak month DECEMBER with 109. Dot field covers 54 weeks × 7 days (369 days); active days are scaled circles. Primary languages by repository (23 repos, 6 languages): JavaScript 11, Python 4, Jupyter Notebook 3, Shell 2, HTML 2, TypeScript 1. Public ledger: 26 public repos, 276 public commits, 15 pull requests, 15 stars, 10 followers.</desc>
 <rect x="0" y="0" width="480" height="1134" fill="#DED8F4"/>
 <text x="24" y="38" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" fill="#171229" font-weight="700" letter-spacing="1.2">AYMEN GUERROUF / DOT ATLAS</text>
-<text x="456" y="38" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" fill="#171229" text-anchor="end" letter-spacing="1">@AYMEN-GUERROUF / 23.12.2026</text>
+<text x="456" y="38" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" fill="#171229" text-anchor="end" letter-spacing="1">@AYMEN-GUERROUF / 24.12.2026</text>
 <line x1="24" y1="50" x2="456" y2="50" stroke="#171229" stroke-width="1"/>
 <text x="24" y="220" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="156" fill="#171229" letter-spacing="-6">aymen</text>
 <text x="456" y="330" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="112" fill="#3822E6" text-anchor="end" letter-spacing="-5">guerrouf</text>
 <text x="24" y="372" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans', 'Liberation Sans', sans-serif" font-size="14" fill="#171229">One dot per day. One year of work, held in the space between.</text>
-<text x="456" y="372" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.8" fill="#766CA3" text-anchor="end" letter-spacing="1">LAST-YEAR WINDOW / 21 DEC 2025 → 23 DEC 2026</text>
+<text x="456" y="372" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.8" fill="#766CA3" text-anchor="end" letter-spacing="1">LAST-YEAR WINDOW / 21 DEC 2025 → 24 DEC 2026</text>
 <line x1="24" y1="394" x2="456" y2="394" stroke="#171229" stroke-width="1"/>
 <text x="24" y="420" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="9.5" fill="#171229" font-weight="700" letter-spacing="1.3">01 — A YEAR, PLOTTED SPARSELY</text>
-<text x="456" y="420" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8" fill="#766CA3" text-anchor="end" letter-spacing="1">368 DAYS · 54 WEEKS · 41 ACTIVE</text>
+<text x="456" y="420" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8" fill="#766CA3" text-anchor="end" letter-spacing="1">369 DAYS · 54 WEEKS · 41 ACTIVE</text>
 <text x="24" y="520" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="108.5" fill="#171229" letter-spacing="-5.1">261</text>
 <text x="24" y="542" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="9" fill="#171229" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS / LAST YEAR</text>
 <line x1="24" y1="562" x2="200" y2="562" stroke="#171229" stroke-width="1"/>
@@ -364,6 +364,7 @@
 <circle cx="443.47" cy="492" r="0.8" fill="#B4AAD9" opacity="0.8"/>
 <circle cx="448" cy="460" r="0.8" fill="#B4AAD9" opacity="0.8"/>
 <circle cx="448" cy="492" r="0.8" fill="#B4AAD9" opacity="0.8"/>
+<circle cx="448" cy="524" r="0.8" fill="#B4AAD9" opacity="0.8"/>
 <circle cx="253.28" cy="428" r="7.6" fill="#3822E6" opacity="0.9"/>
 <circle cx="253.28" cy="460" r="7.6" fill="#3822E6" opacity="0.9"/>
 <circle cx="257.81" cy="492" r="7.6" fill="#3822E6" opacity="0.9"/>
@@ -434,7 +435,7 @@
 <text x="411.77" y="654" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.5" fill="#171229" font-weight="700" letter-spacing="0.4">NOV</text>
 <line x1="434.42" y1="638" x2="434.42" y2="642" stroke="#766CA3" stroke-width="0.8"/>
 <text x="434.42" y="654" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.5" fill="#171229" font-weight="700" letter-spacing="0.4">DEC</text>
-<text x="24" y="674" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.4" fill="#766CA3" letter-spacing="0.5">41 ACTIVE DAYS / 368 DAYS IN WINDOW</text>
+<text x="24" y="674" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.4" fill="#766CA3" letter-spacing="0.5">41 ACTIVE DAYS / 369 DAYS IN WINDOW</text>
 <text x="208" y="674" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7.4" fill="#766CA3" letter-spacing="0.5">FAINT DOT = NO WORK / SOLID DOT = ACTIVE / SIZE SCALES WITH √COUNT / TANGERINE = PEAK</text>
 <line x1="24" y1="692" x2="456" y2="692" stroke="#171229" stroke-width="1"/>
 <text x="24" y="726" font-family="'Liberation Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="9.5" fill="#171229" font-weight="700" letter-spacing="1.3">02 — LANGUAGES, SET BY REPOSITORY</text>
