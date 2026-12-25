@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "username": "Aymen-Guerrouf",
-  "generated_at": "2026-12-24T22:51:29+00:00",
+  "generated_at": "2026-12-25T05:57:06+00:00",
   "profile": {
     "login": "Aymen-Guerrouf",
     "name": "gu3rr0u6",
@@ -132,8 +132,8 @@
   ],
   "contributions": {
     "window_start": "2025-12-21",
-    "window_end": "2026-12-24",
-    "days": 369,
+    "window_end": "2026-12-25",
+    "days": 370,
     "last_year_total": 261,
     "active_days": 41,
     "peak_count": 79,
@@ -1648,6 +1648,10 @@
       ],
       [
         "2026-12-24",
+        0
+      ],
+      [
+        "2026-12-25",
         0
       ]
     ]
