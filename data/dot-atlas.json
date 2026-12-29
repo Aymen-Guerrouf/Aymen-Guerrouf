@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "username": "Aymen-Guerrouf",
-  "generated_at": "2026-12-28T22:25:16+00:00",
+  "generated_at": "2026-12-29T07:02:21+00:00",
   "profile": {
     "login": "Aymen-Guerrouf",
     "name": "gu3rr0u6",
@@ -132,8 +132,8 @@
   ],
   "contributions": {
     "window_start": "2025-12-28",
-    "window_end": "2026-12-28",
-    "days": 366,
+    "window_end": "2026-12-29",
+    "days": 367,
     "last_year_total": 270,
     "active_days": 43,
     "peak_count": 79,
@@ -146,8 +146,8 @@
       "end": "2026-12-21"
     },
     "current_streak": {
-      "days": 2,
-      "end": "2026-12-28"
+      "days": 0,
+      "end": null
     },
     "peak_month": {
       "key": "2026-12",
@@ -1637,6 +1637,10 @@
       [
         "2026-12-28",
         4
+      ],
+      [
+        "2026-12-29",
+        0
       ]
     ]
   }
